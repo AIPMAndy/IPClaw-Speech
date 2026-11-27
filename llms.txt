@@ -1,0 +1,49 @@
+# IPClaw 口播版
+
+> IPClaw 生态的 AI 口播助手 - 选题生成与文案创作工具
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/IPClaw-Speech
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-29
+
+## 这是什么
+
+纯静态前端：AI 口播选题与文案工作台。数据存 Supabase，生成 / 对话 / 爆款分析走 DeepSeek，可部署在 Netlify 等静态托管，无需自建 Node 后端。
+IPClaw 口播版 是 IPClaw 生态https://github.com/AIPMAndy/IPClaw-for-Seniors 的垂直工具，专为内容创作者打造：
+
+## 主要页面
+
+- [IPClaw 口播版 - AI 口播助手](https://github.com/AIPMAndy/IPClaw-Speech/blob/main/index.html)
+
+## 内容目录
+
+- 产品定位
+- 功能概览
+- 技术栈
+- 目录结构
+- 快速开始
+- 本地开发
+- 安全说明
+- 脚本说明
+- IPClaw 生态
+- 联系方式
+- 开源协议
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：IPClaw 口播版
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-29
+- 仓库：https://github.com/AIPMAndy/IPClaw-Speech
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/IPClaw-Speech/blob/main/llms.txt)
